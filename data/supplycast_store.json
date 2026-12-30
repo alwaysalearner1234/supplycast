@@ -1,0 +1,3314 @@
+{
+  "studies": [
+    {
+      "study_id": "ONCO-101",
+      "title": "Solid Tumor Immunotherapy Phase III",
+      "phase": "Phase III",
+      "therapeutic_area": "Oncology",
+      "randomization_label": "2:1 (Active : Placebo)",
+      "countries": [
+        "United States",
+        "Germany",
+        "Switzerland",
+        "Japan",
+        "Sweden"
+      ],
+      "site_groups": [
+        "US-East",
+        "EU-DACH",
+        "APAC-JP",
+        "EU-Nordic"
+      ],
+      "kit_types": [
+        {
+          "kit_type": "ONCO-IV-250",
+          "description": "250mg IV Infusion Vial Pack",
+          "storage": "2–8°C Cold Chain"
+        },
+        {
+          "kit_type": "ONCO-CTRL-PBO",
+          "description": "Matched Placebo Infusion Pack",
+          "storage": "2–8°C Cold Chain"
+        }
+      ],
+      "assumptions_version": "v2.4-2026-12",
+      "data_classification": "Synthetic Demo Data (Zero PII)",
+      "active_sites_total": 48,
+      "target_enrolment": 720
+    },
+    {
+      "study_id": "CARD-204",
+      "title": "Heart Failure Oral Modulator Phase IIb",
+      "phase": "Phase IIb",
+      "therapeutic_area": "Cardiovascular",
+      "randomization_label": "1:1 (Titration : Maintenance)",
+      "countries": [
+        "United States",
+        "France",
+        "United Kingdom",
+        "Brazil"
+      ],
+      "site_groups": [
+        "US-Midwest",
+        "EU-West",
+        "UK-Central",
+        "LATAM-BR"
+      ],
+      "kit_types": [
+        {
+          "kit_type": "CARD-TAB-10",
+          "description": "10mg Oral Titration Blister Kit",
+          "storage": "15–25°C Ambient"
+        },
+        {
+          "kit_type": "CARD-TAB-25",
+          "description": "25mg Oral Maintenance Pack",
+          "storage": "15–25°C Ambient"
+        }
+      ],
+      "assumptions_version": "v1.9-2026-12",
+      "data_classification": "Synthetic Demo Data (Zero PII)",
+      "active_sites_total": 36,
+      "target_enrolment": 540
+    },
+    {
+      "study_id": "DIAB-302",
+      "title": "Metabolic GLP-1 Analog Phase III",
+      "phase": "Phase III",
+      "therapeutic_area": "Metabolic",
+      "randomization_label": "3:1 (Active Pen : Comparator)",
+      "countries": [
+        "United States",
+        "Spain",
+        "Italy",
+        "South Korea"
+      ],
+      "site_groups": [
+        "US-West",
+        "EU-South",
+        "APAC-KR"
+      ],
+      "kit_types": [
+        {
+          "kit_type": "DIAB-PEN-10",
+          "description": "Weekly Auto-Injector Pen Pack",
+          "storage": "2–8°C Cold Chain"
+        },
+        {
+          "kit_type": "DIAB-CTRL-00",
+          "description": "Comparator Injector Pen Pack",
+          "storage": "2–8°C Cold Chain"
+        }
+      ],
+      "assumptions_version": "v3.1-2026-12",
+      "data_classification": "Synthetic Demo Data (Zero PII)",
+      "active_sites_total": 41,
+      "target_enrolment": 610
+    }
+  ],
+  "recruitmentAggregates": [
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2025-07",
+      "planned_count": 15,
+      "actual_count": 14,
+      "active_sites": 7
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2025-08",
+      "planned_count": 14,
+      "actual_count": 14,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2025-09",
+      "planned_count": 14,
+      "actual_count": 13,
+      "active_sites": 9
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2025-10",
+      "planned_count": 13,
+      "actual_count": 14,
+      "active_sites": 9
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2025-11",
+      "planned_count": 14,
+      "actual_count": 13,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2025-12",
+      "planned_count": 14,
+      "actual_count": 14,
+      "active_sites": 11
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-01",
+      "planned_count": 16,
+      "actual_count": 18,
+      "active_sites": 12
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-02",
+      "planned_count": 17,
+      "actual_count": 17,
+      "active_sites": 12
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-03",
+      "planned_count": 19,
+      "actual_count": 18,
+      "active_sites": 13
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-04",
+      "planned_count": 20,
+      "actual_count": 22,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-05",
+      "planned_count": 21,
+      "actual_count": 22,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-06",
+      "planned_count": 21,
+      "actual_count": 26,
+      "active_sites": 15
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-07",
+      "planned_count": 21,
+      "actual_count": 26,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-08",
+      "planned_count": 20,
+      "actual_count": 23,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-09",
+      "planned_count": 19,
+      "actual_count": 21,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-10",
+      "planned_count": 18,
+      "actual_count": 20,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-11",
+      "planned_count": 18,
+      "actual_count": 20,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2026-12",
+      "planned_count": 19,
+      "actual_count": 21,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-01",
+      "planned_count": 21,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-02",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-03",
+      "planned_count": 24,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-04",
+      "planned_count": 25,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-05",
+      "planned_count": 25,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-06",
+      "planned_count": 25,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-07",
+      "planned_count": 24,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-08",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-09",
+      "planned_count": 21,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-10",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-11",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "period": "2027-12",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 16
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2025-07",
+      "planned_count": 12,
+      "actual_count": 11,
+      "active_sites": 6
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2025-08",
+      "planned_count": 11,
+      "actual_count": 12,
+      "active_sites": 7
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2025-09",
+      "planned_count": 11,
+      "actual_count": 12,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2025-10",
+      "planned_count": 11,
+      "actual_count": 12,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2025-11",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 9
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2025-12",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 9
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-01",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-02",
+      "planned_count": 13,
+      "actual_count": 15,
+      "active_sites": 11
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-03",
+      "planned_count": 15,
+      "actual_count": 14,
+      "active_sites": 11
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-04",
+      "planned_count": 16,
+      "actual_count": 18,
+      "active_sites": 12
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-05",
+      "planned_count": 17,
+      "actual_count": 17,
+      "active_sites": 13
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-06",
+      "planned_count": 17,
+      "actual_count": 16,
+      "active_sites": 13
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-07",
+      "planned_count": 16,
+      "actual_count": 16,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-08",
+      "planned_count": 16,
+      "actual_count": 15,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-09",
+      "planned_count": 15,
+      "actual_count": 16,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-10",
+      "planned_count": 14,
+      "actual_count": 15,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-11",
+      "planned_count": 14,
+      "actual_count": 15,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2026-12",
+      "planned_count": 15,
+      "actual_count": 13,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-01",
+      "planned_count": 16,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-02",
+      "planned_count": 17,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-03",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-04",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-05",
+      "planned_count": 20,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-06",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-07",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-08",
+      "planned_count": 17,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-09",
+      "planned_count": 16,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-10",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-11",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "period": "2027-12",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 14
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2025-07",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 5
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2025-08",
+      "planned_count": 8,
+      "actual_count": 7,
+      "active_sites": 5
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2025-09",
+      "planned_count": 8,
+      "actual_count": 8,
+      "active_sites": 5
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2025-10",
+      "planned_count": 8,
+      "actual_count": 8,
+      "active_sites": 6
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2025-11",
+      "planned_count": 8,
+      "actual_count": 9,
+      "active_sites": 6
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2025-12",
+      "planned_count": 8,
+      "actual_count": 8,
+      "active_sites": 7
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-01",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 7
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-02",
+      "planned_count": 10,
+      "actual_count": 11,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-03",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-04",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 9
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-05",
+      "planned_count": 13,
+      "actual_count": 17,
+      "active_sites": 9
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-06",
+      "planned_count": 13,
+      "actual_count": 17,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-07",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-08",
+      "planned_count": 12,
+      "actual_count": 16,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-09",
+      "planned_count": 11,
+      "actual_count": 15,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-10",
+      "planned_count": 11,
+      "actual_count": 15,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-11",
+      "planned_count": 11,
+      "actual_count": 14,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2026-12",
+      "planned_count": 12,
+      "actual_count": 14,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-01",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-02",
+      "planned_count": 13,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-03",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-04",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-05",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-06",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-07",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-08",
+      "planned_count": 13,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-09",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-10",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-11",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "period": "2027-12",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2025-07",
+      "planned_count": 6,
+      "actual_count": 5,
+      "active_sites": 4
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2025-08",
+      "planned_count": 6,
+      "actual_count": 5,
+      "active_sites": 4
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2025-09",
+      "planned_count": 6,
+      "actual_count": 6,
+      "active_sites": 4
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2025-10",
+      "planned_count": 6,
+      "actual_count": 6,
+      "active_sites": 5
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2025-11",
+      "planned_count": 6,
+      "actual_count": 6,
+      "active_sites": 5
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2025-12",
+      "planned_count": 6,
+      "actual_count": 5,
+      "active_sites": 5
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-01",
+      "planned_count": 7,
+      "actual_count": 7,
+      "active_sites": 6
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-02",
+      "planned_count": 7,
+      "actual_count": 8,
+      "active_sites": 6
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-03",
+      "planned_count": 8,
+      "actual_count": 7,
+      "active_sites": 7
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-04",
+      "planned_count": 9,
+      "actual_count": 10,
+      "active_sites": 7
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-05",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 7
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-06",
+      "planned_count": 9,
+      "actual_count": 10,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-07",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-08",
+      "planned_count": 9,
+      "actual_count": 10,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-09",
+      "planned_count": 8,
+      "actual_count": 9,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-10",
+      "planned_count": 8,
+      "actual_count": 8,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-11",
+      "planned_count": 8,
+      "actual_count": 9,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2026-12",
+      "planned_count": 8,
+      "actual_count": 9,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-01",
+      "planned_count": 9,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-02",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-03",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-04",
+      "planned_count": 11,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-05",
+      "planned_count": 11,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-06",
+      "planned_count": 11,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-07",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-08",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-09",
+      "planned_count": 9,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-10",
+      "planned_count": 8,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-11",
+      "planned_count": 8,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "period": "2027-12",
+      "planned_count": 8,
+      "actual_count": null,
+      "active_sites": 8
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2025-07",
+      "planned_count": 13,
+      "actual_count": 13,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2025-08",
+      "planned_count": 12,
+      "actual_count": 12,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2025-09",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2025-10",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2025-11",
+      "planned_count": 12,
+      "actual_count": 12,
+      "active_sites": 8
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2025-12",
+      "planned_count": 12,
+      "actual_count": 11,
+      "active_sites": 8
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-01",
+      "planned_count": 13,
+      "actual_count": 15,
+      "active_sites": 9
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-02",
+      "planned_count": 15,
+      "actual_count": 17,
+      "active_sites": 9
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-03",
+      "planned_count": 16,
+      "actual_count": 15,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-04",
+      "planned_count": 17,
+      "actual_count": 18,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-05",
+      "planned_count": 18,
+      "actual_count": 24,
+      "active_sites": 11
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-06",
+      "planned_count": 18,
+      "actual_count": 24,
+      "active_sites": 11
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-07",
+      "planned_count": 18,
+      "actual_count": 26,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-08",
+      "planned_count": 17,
+      "actual_count": 24,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-09",
+      "planned_count": 16,
+      "actual_count": 20,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-10",
+      "planned_count": 16,
+      "actual_count": 19,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-11",
+      "planned_count": 16,
+      "actual_count": 23,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2026-12",
+      "planned_count": 17,
+      "actual_count": 20,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-01",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-02",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-03",
+      "planned_count": 21,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-04",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-05",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-06",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-07",
+      "planned_count": 21,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-08",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-09",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-10",
+      "planned_count": 17,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-11",
+      "planned_count": 17,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "period": "2027-12",
+      "planned_count": 17,
+      "actual_count": null,
+      "active_sites": 12
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2025-07",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2025-08",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2025-09",
+      "planned_count": 9,
+      "actual_count": 8,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2025-10",
+      "planned_count": 9,
+      "actual_count": 8,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2025-11",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2025-12",
+      "planned_count": 9,
+      "actual_count": 8,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-01",
+      "planned_count": 10,
+      "actual_count": 12,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-02",
+      "planned_count": 11,
+      "actual_count": 12,
+      "active_sites": 8
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-03",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 8
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-04",
+      "planned_count": 13,
+      "actual_count": 12,
+      "active_sites": 9
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-05",
+      "planned_count": 13,
+      "actual_count": 14,
+      "active_sites": 9
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-06",
+      "planned_count": 13,
+      "actual_count": 12,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-07",
+      "planned_count": 13,
+      "actual_count": 13,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-08",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-09",
+      "planned_count": 12,
+      "actual_count": 11,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-10",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-11",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2026-12",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-01",
+      "planned_count": 13,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-02",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-03",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-04",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-05",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-06",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-07",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-08",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-09",
+      "planned_count": 13,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-10",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-11",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "period": "2027-12",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2025-07",
+      "planned_count": 7,
+      "actual_count": 6,
+      "active_sites": 3
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2025-08",
+      "planned_count": 7,
+      "actual_count": 7,
+      "active_sites": 3
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2025-09",
+      "planned_count": 7,
+      "actual_count": 6,
+      "active_sites": 4
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2025-10",
+      "planned_count": 7,
+      "actual_count": 6,
+      "active_sites": 4
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2025-11",
+      "planned_count": 7,
+      "actual_count": 7,
+      "active_sites": 4
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2025-12",
+      "planned_count": 7,
+      "actual_count": 8,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-01",
+      "planned_count": 8,
+      "actual_count": 9,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-02",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-03",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-04",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-05",
+      "planned_count": 10,
+      "actual_count": 12,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-06",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-07",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-08",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-09",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-10",
+      "planned_count": 9,
+      "actual_count": 11,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-11",
+      "planned_count": 9,
+      "actual_count": 10,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2026-12",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-01",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-02",
+      "planned_count": 11,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-03",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-04",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-05",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-06",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-07",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-08",
+      "planned_count": 11,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-09",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-10",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-11",
+      "planned_count": 9,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "period": "2027-12",
+      "planned_count": 10,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2025-07",
+      "planned_count": 9,
+      "actual_count": 9,
+      "active_sites": 3
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2025-08",
+      "planned_count": 8,
+      "actual_count": 7,
+      "active_sites": 3
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2025-09",
+      "planned_count": 8,
+      "actual_count": 8,
+      "active_sites": 4
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2025-10",
+      "planned_count": 8,
+      "actual_count": 8,
+      "active_sites": 4
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2025-11",
+      "planned_count": 8,
+      "actual_count": 7,
+      "active_sites": 4
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2025-12",
+      "planned_count": 8,
+      "actual_count": 8,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-01",
+      "planned_count": 9,
+      "actual_count": 10,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-02",
+      "planned_count": 10,
+      "actual_count": 12,
+      "active_sites": 5
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-03",
+      "planned_count": 11,
+      "actual_count": 12,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-04",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-05",
+      "planned_count": 13,
+      "actual_count": 12,
+      "active_sites": 6
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-06",
+      "planned_count": 13,
+      "actual_count": 12,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-07",
+      "planned_count": 13,
+      "actual_count": 11,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-08",
+      "planned_count": 12,
+      "actual_count": 10,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-09",
+      "planned_count": 12,
+      "actual_count": 9,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-10",
+      "planned_count": 11,
+      "actual_count": 10,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-11",
+      "planned_count": 11,
+      "actual_count": 10,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2026-12",
+      "planned_count": 12,
+      "actual_count": 11,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-01",
+      "planned_count": 13,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-02",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-03",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-04",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-05",
+      "planned_count": 16,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-06",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-07",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-08",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-09",
+      "planned_count": 13,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-10",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-11",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "period": "2027-12",
+      "planned_count": 12,
+      "actual_count": null,
+      "active_sites": 7
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2025-07",
+      "planned_count": 17,
+      "actual_count": 16,
+      "active_sites": 8
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2025-08",
+      "planned_count": 17,
+      "actual_count": 16,
+      "active_sites": 9
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2025-09",
+      "planned_count": 16,
+      "actual_count": 16,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2025-10",
+      "planned_count": 15,
+      "actual_count": 14,
+      "active_sites": 11
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2025-11",
+      "planned_count": 15,
+      "actual_count": 15,
+      "active_sites": 11
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2025-12",
+      "planned_count": 16,
+      "actual_count": 18,
+      "active_sites": 12
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-01",
+      "planned_count": 18,
+      "actual_count": 19,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-02",
+      "planned_count": 20,
+      "actual_count": 23,
+      "active_sites": 14
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-03",
+      "planned_count": 21,
+      "actual_count": 22,
+      "active_sites": 15
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-04",
+      "planned_count": 23,
+      "actual_count": 22,
+      "active_sites": 15
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-05",
+      "planned_count": 24,
+      "actual_count": 26,
+      "active_sites": 16
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-06",
+      "planned_count": 24,
+      "actual_count": 30,
+      "active_sites": 17
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-07",
+      "planned_count": 24,
+      "actual_count": 31,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-08",
+      "planned_count": 23,
+      "actual_count": 29,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-09",
+      "planned_count": 21,
+      "actual_count": 23,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-10",
+      "planned_count": 21,
+      "actual_count": 21,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-11",
+      "planned_count": 21,
+      "actual_count": 22,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2026-12",
+      "planned_count": 22,
+      "actual_count": 24,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-01",
+      "planned_count": 23,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-02",
+      "planned_count": 25,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-03",
+      "planned_count": 27,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-04",
+      "planned_count": 28,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-05",
+      "planned_count": 29,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-06",
+      "planned_count": 28,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-07",
+      "planned_count": 27,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-08",
+      "planned_count": 25,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-09",
+      "planned_count": 23,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-10",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-11",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "period": "2027-12",
+      "planned_count": 22,
+      "actual_count": null,
+      "active_sites": 18
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2025-07",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 6
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2025-08",
+      "planned_count": 11,
+      "actual_count": 10,
+      "active_sites": 6
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2025-09",
+      "planned_count": 11,
+      "actual_count": 12,
+      "active_sites": 7
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2025-10",
+      "planned_count": 10,
+      "actual_count": 11,
+      "active_sites": 8
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2025-11",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 8
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2025-12",
+      "planned_count": 11,
+      "actual_count": 10,
+      "active_sites": 9
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-01",
+      "planned_count": 12,
+      "actual_count": 12,
+      "active_sites": 9
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-02",
+      "planned_count": 13,
+      "actual_count": 14,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-03",
+      "planned_count": 14,
+      "actual_count": 14,
+      "active_sites": 11
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-04",
+      "planned_count": 15,
+      "actual_count": 15,
+      "active_sites": 11
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-05",
+      "planned_count": 16,
+      "actual_count": 16,
+      "active_sites": 12
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-06",
+      "planned_count": 16,
+      "actual_count": 18,
+      "active_sites": 12
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-07",
+      "planned_count": 16,
+      "actual_count": 16,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-08",
+      "planned_count": 15,
+      "actual_count": 0,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-09",
+      "planned_count": 14,
+      "actual_count": 15,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-10",
+      "planned_count": 14,
+      "actual_count": 13,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-11",
+      "planned_count": 14,
+      "actual_count": 16,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-12",
+      "planned_count": 14,
+      "actual_count": 14,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-01",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-02",
+      "planned_count": 16,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-03",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-04",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-05",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-06",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-07",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-08",
+      "planned_count": 16,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-09",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-10",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-11",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2027-12",
+      "planned_count": 14,
+      "actual_count": null,
+      "active_sites": 13
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2025-07",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 5
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2025-08",
+      "planned_count": 10,
+      "actual_count": 11,
+      "active_sites": 5
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2025-09",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 5
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2025-10",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 6
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2025-11",
+      "planned_count": 10,
+      "actual_count": 10,
+      "active_sites": 6
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2025-12",
+      "planned_count": 11,
+      "actual_count": 11,
+      "active_sites": 7
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-01",
+      "planned_count": 12,
+      "actual_count": 13,
+      "active_sites": 7
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-02",
+      "planned_count": 13,
+      "actual_count": 15,
+      "active_sites": 8
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-03",
+      "planned_count": 14,
+      "actual_count": 16,
+      "active_sites": 8
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-04",
+      "planned_count": 15,
+      "actual_count": 15,
+      "active_sites": 9
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-05",
+      "planned_count": 16,
+      "actual_count": 19,
+      "active_sites": 9
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-06",
+      "planned_count": 16,
+      "actual_count": 18,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-07",
+      "planned_count": 16,
+      "actual_count": 19,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-08",
+      "planned_count": 15,
+      "actual_count": 20,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-09",
+      "planned_count": 15,
+      "actual_count": 19,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-10",
+      "planned_count": 14,
+      "actual_count": 18,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-11",
+      "planned_count": 14,
+      "actual_count": 20,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2026-12",
+      "planned_count": 15,
+      "actual_count": 18,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-01",
+      "planned_count": 16,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-02",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-03",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-04",
+      "planned_count": 20,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-05",
+      "planned_count": 20,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-06",
+      "planned_count": 20,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-07",
+      "planned_count": 19,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-08",
+      "planned_count": 18,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-09",
+      "planned_count": 16,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-10",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-11",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    },
+    {
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "period": "2027-12",
+      "planned_count": 15,
+      "actual_count": null,
+      "active_sites": 10
+    }
+  ],
+  "kitRequirementRules": [
+    {
+      "rule_id": "ONCO-R1",
+      "study_id": "ONCO-101",
+      "treatment_group": "Active Immunotherapy",
+      "allocation_ratio": 0.6667,
+      "visit_code": "W0",
+      "visit_month_offset": 0,
+      "kit_type": "ONCO-IV-250",
+      "quantity": 2,
+      "effective_version": "v2.4-2026-12",
+      "treatment_duration_months": 6
+    },
+    {
+      "rule_id": "ONCO-R2",
+      "study_id": "ONCO-101",
+      "treatment_group": "Active Immunotherapy",
+      "allocation_ratio": 0.6667,
+      "visit_code": "W4",
+      "visit_month_offset": 1,
+      "kit_type": "ONCO-IV-250",
+      "quantity": 1,
+      "effective_version": "v2.4-2026-12",
+      "treatment_duration_months": 6
+    },
+    {
+      "rule_id": "ONCO-R3",
+      "study_id": "ONCO-101",
+      "treatment_group": "Active Immunotherapy",
+      "allocation_ratio": 0.6667,
+      "visit_code": "W8",
+      "visit_month_offset": 2,
+      "kit_type": "ONCO-IV-250",
+      "quantity": 2,
+      "effective_version": "v2.4-2026-12",
+      "treatment_duration_months": 6
+    },
+    {
+      "rule_id": "ONCO-R4",
+      "study_id": "ONCO-101",
+      "treatment_group": "Matched Placebo",
+      "allocation_ratio": 0.3333,
+      "visit_code": "W0",
+      "visit_month_offset": 0,
+      "kit_type": "ONCO-CTRL-PBO",
+      "quantity": 2,
+      "effective_version": "v2.4-2026-12",
+      "treatment_duration_months": 6
+    },
+    {
+      "rule_id": "ONCO-R5",
+      "study_id": "ONCO-101",
+      "treatment_group": "Matched Placebo",
+      "allocation_ratio": 0.3333,
+      "visit_code": "W4",
+      "visit_month_offset": 1,
+      "kit_type": "ONCO-CTRL-PBO",
+      "quantity": 1,
+      "effective_version": "v2.4-2026-12",
+      "treatment_duration_months": 6
+    },
+    {
+      "rule_id": "CARD-R1",
+      "study_id": "CARD-204",
+      "treatment_group": "Low-Dose Titration Arm",
+      "allocation_ratio": 0.5,
+      "visit_code": "W0",
+      "visit_month_offset": 0,
+      "kit_type": "CARD-TAB-10",
+      "quantity": 2,
+      "effective_version": "v1.9-2026-12",
+      "treatment_duration_months": 4
+    },
+    {
+      "rule_id": "CARD-R2",
+      "study_id": "CARD-204",
+      "treatment_group": "Low-Dose Titration Arm",
+      "allocation_ratio": 0.5,
+      "visit_code": "W4",
+      "visit_month_offset": 1,
+      "kit_type": "CARD-TAB-10",
+      "quantity": 2,
+      "effective_version": "v1.9-2026-12",
+      "treatment_duration_months": 4
+    },
+    {
+      "rule_id": "CARD-R3",
+      "study_id": "CARD-204",
+      "treatment_group": "High-Dose Maintenance Arm",
+      "allocation_ratio": 0.5,
+      "visit_code": "W0",
+      "visit_month_offset": 0,
+      "kit_type": "CARD-TAB-25",
+      "quantity": 1,
+      "effective_version": "v1.9-2026-12",
+      "treatment_duration_months": 4
+    },
+    {
+      "rule_id": "CARD-R4",
+      "study_id": "CARD-204",
+      "treatment_group": "High-Dose Maintenance Arm",
+      "allocation_ratio": 0.5,
+      "visit_code": "W8",
+      "visit_month_offset": 2,
+      "kit_type": "CARD-TAB-25",
+      "quantity": 3,
+      "effective_version": "v1.9-2026-12",
+      "treatment_duration_months": 4
+    },
+    {
+      "rule_id": "DIAB-R1",
+      "study_id": "DIAB-302",
+      "treatment_group": "Active GLP-1 Arm",
+      "allocation_ratio": 0.75,
+      "visit_code": "W0",
+      "visit_month_offset": 0,
+      "kit_type": "DIAB-PEN-10",
+      "quantity": 2,
+      "effective_version": "v3.1-2026-12",
+      "treatment_duration_months": 5
+    },
+    {
+      "rule_id": "DIAB-R2",
+      "study_id": "DIAB-302",
+      "treatment_group": "Active GLP-1 Arm",
+      "allocation_ratio": 0.75,
+      "visit_code": "W4",
+      "visit_month_offset": 1,
+      "kit_type": "DIAB-PEN-10",
+      "quantity": 2,
+      "effective_version": "v3.1-2026-12",
+      "treatment_duration_months": 5
+    },
+    {
+      "rule_id": "DIAB-R3",
+      "study_id": "DIAB-302",
+      "treatment_group": "Comparator Arm",
+      "allocation_ratio": 0.25,
+      "visit_code": "W0",
+      "visit_month_offset": 0,
+      "kit_type": "DIAB-CTRL-00",
+      "quantity": 2,
+      "effective_version": "v3.1-2026-12",
+      "treatment_duration_months": 5
+    }
+  ],
+  "inventorySnapshots": [
+    {
+      "snapshot_id": "INV-O1",
+      "study_id": "ONCO-101",
+      "location_group": "US-East",
+      "kit_type": "ONCO-IV-250",
+      "lot_code": "SYN-O26A",
+      "available_qty": 210,
+      "expiry_date": "2027-08-31",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 260,
+      "replenishment_period": "2027-04"
+    },
+    {
+      "snapshot_id": "INV-O2",
+      "study_id": "ONCO-101",
+      "location_group": "US-East",
+      "kit_type": "ONCO-CTRL-PBO",
+      "lot_code": "SYN-O26B",
+      "available_qty": 120,
+      "expiry_date": "2027-10-31",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 150,
+      "replenishment_period": "2027-06"
+    },
+    {
+      "snapshot_id": "INV-O3",
+      "study_id": "ONCO-101",
+      "location_group": "EU-DACH",
+      "kit_type": "ONCO-IV-250",
+      "lot_code": "SYN-O25X",
+      "available_qty": 96,
+      "expiry_date": "2027-02-28",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 190,
+      "replenishment_period": "2027-05"
+    },
+    {
+      "snapshot_id": "INV-O4",
+      "study_id": "ONCO-101",
+      "location_group": "EU-DACH",
+      "kit_type": "ONCO-CTRL-PBO",
+      "lot_code": "SYN-O26C",
+      "available_qty": 115,
+      "expiry_date": "2027-11-30",
+      "snapshot_date": "2026-12-28"
+    },
+    {
+      "snapshot_id": "INV-O5",
+      "study_id": "ONCO-101",
+      "location_group": "APAC-JP",
+      "kit_type": "ONCO-IV-250",
+      "lot_code": "SYN-O26D",
+      "available_qty": 110,
+      "expiry_date": "2027-09-30",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 180,
+      "replenishment_period": "2027-07"
+    },
+    {
+      "snapshot_id": "INV-O6",
+      "study_id": "ONCO-101",
+      "location_group": "EU-Nordic",
+      "kit_type": "ONCO-IV-250",
+      "lot_code": "SYN-O26E",
+      "available_qty": 145,
+      "expiry_date": "2027-12-31",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 140,
+      "replenishment_period": "2027-06"
+    },
+    {
+      "snapshot_id": "INV-O7",
+      "study_id": "ONCO-101",
+      "location_group": "US-East",
+      "kit_type": "ONCO-IV-250",
+      "lot_code": "SYN-O27R",
+      "available_qty": 180,
+      "expiry_date": "2028-02-28",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 280,
+      "replenishment_period": "2027-08"
+    },
+    {
+      "snapshot_id": "INV-C1",
+      "study_id": "CARD-204",
+      "location_group": "US-Midwest",
+      "kit_type": "CARD-TAB-10",
+      "lot_code": "SYN-C26A",
+      "available_qty": 130,
+      "expiry_date": "2027-07-31",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 160,
+      "replenishment_period": "2027-05"
+    },
+    {
+      "snapshot_id": "INV-C2",
+      "study_id": "CARD-204",
+      "location_group": "EU-West",
+      "kit_type": "CARD-TAB-10",
+      "lot_code": "SYN-C26B",
+      "available_qty": 185,
+      "expiry_date": "2027-10-31",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 170,
+      "replenishment_period": "2027-06"
+    },
+    {
+      "snapshot_id": "INV-C3",
+      "study_id": "CARD-204",
+      "location_group": "UK-Central",
+      "kit_type": "CARD-TAB-25",
+      "lot_code": "SYN-C26C",
+      "available_qty": 160,
+      "expiry_date": "2027-09-30",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 150,
+      "replenishment_period": "2027-07"
+    },
+    {
+      "snapshot_id": "INV-C4",
+      "study_id": "CARD-204",
+      "location_group": "LATAM-BR",
+      "kit_type": "CARD-TAB-10",
+      "lot_code": "SYN-C25X",
+      "available_qty": 84,
+      "expiry_date": "2027-03-15",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 150,
+      "replenishment_period": "2027-04"
+    },
+    {
+      "snapshot_id": "INV-C5",
+      "study_id": "CARD-204",
+      "location_group": "US-Midwest",
+      "kit_type": "CARD-TAB-25",
+      "lot_code": "SYN-C26D",
+      "available_qty": 150,
+      "expiry_date": "2027-11-30",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 180,
+      "replenishment_period": "2027-08"
+    },
+    {
+      "snapshot_id": "INV-D1",
+      "study_id": "DIAB-302",
+      "location_group": "US-West",
+      "kit_type": "DIAB-PEN-10",
+      "lot_code": "SYN-D26A",
+      "available_qty": 280,
+      "expiry_date": "2027-09-30",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 310,
+      "replenishment_period": "2027-05"
+    },
+    {
+      "snapshot_id": "INV-D2",
+      "study_id": "DIAB-302",
+      "location_group": "EU-South",
+      "kit_type": "DIAB-PEN-10",
+      "lot_code": "SYN-D26B",
+      "available_qty": 190,
+      "expiry_date": "2027-10-31",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 200,
+      "replenishment_period": "2027-06"
+    },
+    {
+      "snapshot_id": "INV-D3",
+      "study_id": "DIAB-302",
+      "location_group": "APAC-KR",
+      "kit_type": "DIAB-PEN-10",
+      "lot_code": "SYN-D25X",
+      "available_qty": 108,
+      "expiry_date": "2027-02-20",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 210,
+      "replenishment_period": "2027-06"
+    },
+    {
+      "snapshot_id": "INV-D4",
+      "study_id": "DIAB-302",
+      "location_group": "US-West",
+      "kit_type": "DIAB-CTRL-00",
+      "lot_code": "SYN-D26C",
+      "available_qty": 165,
+      "expiry_date": "2027-12-31",
+      "snapshot_date": "2026-12-28",
+      "planned_replenishment_qty": 170,
+      "replenishment_period": "2027-07"
+    }
+  ],
+  "supplyLeadTimes": [
+    {
+      "study_or_supply_group": "ONCO-101:US-East",
+      "study_id": "ONCO-101",
+      "country_site_group": "US-East",
+      "kit_type": "ONCO-IV-250",
+      "lead_time_days": 42,
+      "buffer_rule": {
+        "type": "percent",
+        "value": 25
+      }
+    },
+    {
+      "study_or_supply_group": "ONCO-101:EU-DACH",
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-DACH",
+      "kit_type": "ONCO-IV-250",
+      "lead_time_days": 35,
+      "buffer_rule": {
+        "type": "percent",
+        "value": 25
+      }
+    },
+    {
+      "study_or_supply_group": "ONCO-101:APAC-JP",
+      "study_id": "ONCO-101",
+      "country_site_group": "APAC-JP",
+      "kit_type": "ONCO-IV-250",
+      "lead_time_days": 68,
+      "buffer_rule": {
+        "type": "days",
+        "value": 60
+      }
+    },
+    {
+      "study_or_supply_group": "ONCO-101:EU-Nordic",
+      "study_id": "ONCO-101",
+      "country_site_group": "EU-Nordic",
+      "kit_type": "ONCO-IV-250",
+      "lead_time_days": 40,
+      "buffer_rule": {
+        "type": "percent",
+        "value": 20
+      }
+    },
+    {
+      "study_or_supply_group": "CARD-204:US-Midwest",
+      "study_id": "CARD-204",
+      "country_site_group": "US-Midwest",
+      "kit_type": "CARD-TAB-10",
+      "lead_time_days": 35,
+      "buffer_rule": {
+        "type": "percent",
+        "value": 25
+      }
+    },
+    {
+      "study_or_supply_group": "CARD-204:EU-West",
+      "study_id": "CARD-204",
+      "country_site_group": "EU-West",
+      "kit_type": "CARD-TAB-10",
+      "lead_time_days": 30,
+      "buffer_rule": {
+        "type": "percent",
+        "value": 20
+      }
+    },
+    {
+      "study_or_supply_group": "CARD-204:UK-Central",
+      "study_id": "CARD-204",
+      "country_site_group": "UK-Central",
+      "kit_type": "CARD-TAB-25",
+      "lead_time_days": 45,
+      "buffer_rule": {
+        "type": "days",
+        "value": 45
+      }
+    },
+    {
+      "study_or_supply_group": "CARD-204:LATAM-BR",
+      "study_id": "CARD-204",
+      "country_site_group": "LATAM-BR",
+      "kit_type": "CARD-TAB-10",
+      "lead_time_days": 62,
+      "buffer_rule": {
+        "type": "days",
+        "value": 55
+      }
+    },
+    {
+      "study_or_supply_group": "DIAB-302:US-West",
+      "study_id": "DIAB-302",
+      "country_site_group": "US-West",
+      "kit_type": "DIAB-PEN-10",
+      "lead_time_days": 38,
+      "buffer_rule": {
+        "type": "percent",
+        "value": 25
+      }
+    },
+    {
+      "study_or_supply_group": "DIAB-302:EU-South",
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "kit_type": "DIAB-PEN-10",
+      "lead_time_days": 35,
+      "buffer_rule": {
+        "type": "percent",
+        "value": 20
+      }
+    },
+    {
+      "study_or_supply_group": "DIAB-302:APAC-KR",
+      "study_id": "DIAB-302",
+      "country_site_group": "APAC-KR",
+      "kit_type": "DIAB-PEN-10",
+      "lead_time_days": 72,
+      "buffer_rule": {
+        "type": "days",
+        "value": 65
+      }
+    }
+  ],
+  "forecastRuns": [
+    {
+      "run_id": "HIST-ONCO-Q2-BASE",
+      "study_id": "ONCO-101",
+      "country_site_group": "ALL",
+      "period": "2026-06",
+      "method": "baseline",
+      "created_at": "2026-06-30T09:15:00Z",
+      "assumptions_version": "v2.2-2026-06",
+      "is_historical_snapshot": true,
+      "label": "ONCO-101 · 2026-Q2 Baseline Snapshot"
+    },
+    {
+      "run_id": "HIST-ONCO-Q2-GBR",
+      "study_id": "ONCO-101",
+      "country_site_group": "ALL",
+      "period": "2026-06",
+      "method": "sklearn_gbr",
+      "created_at": "2026-06-30T09:20:00Z",
+      "assumptions_version": "v2.2-2026-06",
+      "is_historical_snapshot": true,
+      "label": "ONCO-101 · 2026-Q2 Gradient Boosted Snapshot"
+    },
+    {
+      "run_id": "HIST-CARD-Q2-RIDGE",
+      "study_id": "CARD-204",
+      "country_site_group": "ALL",
+      "period": "2026-06",
+      "method": "sklearn_ridge",
+      "created_at": "2026-06-29T14:10:00Z",
+      "assumptions_version": "v1.8-2026-06",
+      "is_historical_snapshot": true,
+      "label": "CARD-204 · 2026-Q2 Ridge Snapshot"
+    },
+    {
+      "run_id": "HIST-DIAB-Q2-EUSOUTH",
+      "study_id": "DIAB-302",
+      "country_site_group": "EU-South",
+      "period": "2026-06",
+      "method": "baseline",
+      "created_at": "2026-06-28T11:45:00Z",
+      "assumptions_version": "v3.0-2026-06",
+      "is_historical_snapshot": true,
+      "label": "DIAB-302 EU-South · Zero-Actual Pause Snapshot"
+    }
+  ],
+  "forecastResultsByRun": {},
+  "historicalPredictionsByRun": {
+    "HIST-ONCO-Q2-BASE": {
+      "2026-07": 56,
+      "2026-08": 58,
+      "2026-09": 58,
+      "2026-10": 50,
+      "2026-11": 53,
+      "2026-12": 54,
+      "2027-01": 50,
+      "2027-02": 56
+    },
+    "HIST-ONCO-Q2-GBR": {
+      "2026-07": 64,
+      "2026-08": 60,
+      "2026-09": 61,
+      "2026-10": 55,
+      "2026-11": 58,
+      "2026-12": 54,
+      "2027-01": 58,
+      "2027-02": 59
+    },
+    "HIST-CARD-Q2-RIDGE": {
+      "2026-07": 59,
+      "2026-08": 51,
+      "2026-09": 49,
+      "2026-10": 46,
+      "2026-11": 53,
+      "2026-12": 48,
+      "2027-01": 53,
+      "2027-02": 52
+    },
+    "HIST-DIAB-Q2-EUSOUTH": {
+      "2026-07": 14,
+      "2026-08": 12,
+      "2026-09": 14,
+      "2026-10": 11,
+      "2026-11": 15,
+      "2026-12": 13,
+      "2027-01": 13,
+      "2027-02": 15
+    }
+  },
+  "scenarios": [],
+  "alertReviews": {},
+  "auditLog": [
+    {
+      "entry_id": "AUD-INIT-01",
+      "timestamp": "2026-12-28T08:00:00Z",
+      "action": "forecast_generated",
+      "actor": "SupplyCast Seed Engine",
+      "study_id": "ONCO-101",
+      "target_id": "HIST-ONCO-Q2-GBR",
+      "summary": "Loaded synthetic multi-country baseline snapshots (Zero PII · Advisory Only)."
+    }
+  ]
+}
